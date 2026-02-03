@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @JQnicoKA
 - 👀 I’m interested in Data Science, programming and Machine Learning
 - 🌱 I am a recent graduate of Computer Engineering and Entrepreneurship
-- 🎓 I am looking for an interesting PhD in the field of IA ...
+- 💻 I am currently searching for an interesting position in software development or machine learning.
 - 📫 How to reach me : nicolas.lcspro@gmail.com
 
 <!---
