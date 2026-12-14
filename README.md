@@ -1,4 +1,4 @@
-#👋 Hi There !#
+👋 Hi There !
   
 I am Nicolas, an AI Engineer based in France.
 
