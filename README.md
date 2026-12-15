@@ -2,7 +2,8 @@
   
 I am Nicolas, an AI Engineer based in France.
 
-I am continuously working on a project, and I'm not shy using many different tools and languages.
+I am continuously working on various projects, and I'm not shy using many different tools and languages.
+
 If an idea pops into my head, chances are I'll build it right away.
 
 My main tech is : 
