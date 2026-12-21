@@ -40,9 +40,9 @@ Un projet de plus qui illustre ce que j'aime faire : partir d'une idée et aller
 
 ## 🚀 Explore my projects
 
-Tu trouveras ici une sélection de mes projets épinglés.
+Vous trouverez ici une sélection de mes projets épinglés.
 
-Du machine learning aux applications, en passant par des expérimentations techniques : il y a probablement un peu de tout !
+Du machine learning aux applications, en passant par des expérimentations techniques : il y a un peu de tout !
 
 **Explore, teste, et n'hésite pas à jeter un œil.** 👀
 
