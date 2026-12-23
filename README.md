@@ -1,6 +1,6 @@
 # 👋 Salut, moi c'est Nicolas !
 
-### 🤖 AI Engineer · 🇫🇷 France · 💻 Builder at heart
+### 🤖 AI Engineer · 💻 Builder at heart
 
 Je suis ingénieur en intelligence artificielle, passionné par la tech, l'expérimentation et la création de projets.
 
