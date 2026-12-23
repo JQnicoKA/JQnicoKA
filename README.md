@@ -32,7 +32,7 @@ Toujours curieux de découvrir de nouveaux outils et de nouvelles façons de con
 
 ### HistoryNote
 
-Une application iOS que j'ai récemment lancée !
+Une application iOS que j'ai récemment lancée ! !(https://historynote.fr)
 
 Un projet de plus qui illustre ce que j'aime faire : partir d'une idée et aller jusqu'à un produit concret.
 
